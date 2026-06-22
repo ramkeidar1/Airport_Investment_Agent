@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Base legs -->
+  <rect x="10" y="38" width="6" height="8" rx="1" fill="#4a90d9"/>
+  <rect x="32" y="38" width="6" height="8" rx="1" fill="#4a90d9"/>
+  <!-- Slanted supports -->
+  <polygon points="13,38 20,22 28,22 35,38" fill="#5a9fe8"/>
+  <!-- Tower shaft -->
+  <rect x="20" y="10" width="8" height="14" rx="1" fill="#4a90d9"/>
+  <!-- Cab (glass box) -->
+  <rect x="14" y="4" width="20" height="10" rx="2" fill="#2c6fad"/>
+  <!-- Cab windows -->
+  <rect x="16" y="6" width="5" height="6" rx="1" fill="#a8d8ff" opacity="0.9"/>
+  <rect x="23" y="6" width="5" height="6" rx="1" fill="#a8d8ff" opacity="0.9"/>
+  <rect x="30" y="6" width="2" height="6" rx="1" fill="#a8d8ff" opacity="0.9"/>
+  <!-- Antenna -->
+  <line x1="24" y1="4" x2="24" y2="0" stroke="#2c6fad" stroke-width="2" stroke-linecap="round"/>
+  <!-- Ground bar -->
+  <rect x="6" y="44" width="36" height="3" rx="1.5" fill="#2c6fad"/>
+</svg>
